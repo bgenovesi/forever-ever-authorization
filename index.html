@@ -199,11 +199,11 @@
       </div>
       <div class="sig-foot">
         <details class="terms"><summary>Full terms</summary><div class="terms-body">
-          <p><b>1. Authorization.</b> I authorize Forever Ever (the "Venue") to charge the payment card presented for the table minimum, all purchases added to my table's check, the disclosed 12% Admin Fee, applicable sales taxes, and any gratuity I voluntarily authorize. I confirm that I am the cardholder or am authorized to use the payment card. I accept responsibility for purchases authorized on behalf of my party and added to my table's check.</p>
+          <p><b>1. Authorization.</b> I authorize Forever Ever (the "Venue") to charge the payment card presented for the table minimum, all purchases added to my table's check, the disclosed 22% Admin Fee, applicable sales taxes, and any gratuity I voluntarily authorize. I confirm that I am the cardholder or am authorized to use the payment card. I accept responsibility for purchases authorized on behalf of my party and added to my table's check.</p>
           <p><b>2. Card Authorization and Pre-Authorization Hold.</b> I authorize the Venue to place a pre-authorization hold on my payment card to verify available funds and secure payment for my table. I understand that a pre-authorization hold is not a completed charge. The hold amount may differ from the final transaction amount. Only amounts properly charged under this authorization will be captured. My financial institution controls the release of unused authorization amounts, and release times may vary.</p>
           <p><b>3. Table Minimum.</b> I acknowledge and agree to the table minimum disclosed above. The table minimum is a required purchase commitment and will be charged in full at seating, regardless of whether the full amount is consumed. Any unused portion of the table minimum is non-refundable, non-transferable, and not redeemable for cash or another date, except as required by applicable law or otherwise approved by management. Purchases exceeding the table minimum will be charged at applicable menu prices.</p>
           <p><b>4. Deposit.</b> Any deposit paid through SevenRooms will be credited toward the applicable table minimum. Deposits are subject to the cancellation and refund policy disclosed in the reservation confirmation. I acknowledge that the deposit and table minimum are separate payment components and that any applicable balance remains due.</p>
-          <p><b>5. Admin Fee.</b> A 12% Admin Fee will be added to the check as disclosed before purchase. The Admin Fee is retained by the Venue to cover operating costs and is not a gratuity or payment distributed to service staff. Gratuity is not included and is at my discretion. Applicable sales taxes will be calculated in accordance with law.</p>
+          <p><b>5. Admin Fee.</b> A 22% Admin Fee will be added to the check as disclosed before purchase. The Admin Fee is retained by the Venue to cover operating costs and is not a gratuity or payment distributed to service staff. Gratuity is not included and is at my discretion. Applicable sales taxes will be calculated in accordance with law.</p>
           <p><b>6. Open Checks and Departure.</b> I authorize the Venue to process payment for the outstanding balance of purchases made and services provided to my table during this visit using the payment card authorized above. If I leave without closing my check or my check remains open at closing, I authorize the Venue to process the actual, itemized outstanding balance, including applicable disclosed fees and taxes and any gratuity I have authorized.</p>
           <p><b>7. Declined Transactions.</b> If a pre-authorization hold or final payment is declined, I agree to provide an alternative valid payment method before seating or before leaving the Venue, as applicable. All outstanding authorized purchases and balances remain my responsibility.</p>
           <p><b>8. Bottles and Service.</b> All bottles and beverages are served by Venue staff. Purchases ordered or authorized for my table will be added to my table's check. Unopened bottles may be returned only with management approval before the check is closed. Opened bottles may not be removed from the premises. Any concerns regarding items served or charges should be brought to management's attention promptly.</p>
@@ -235,7 +235,7 @@
 /* ====== CONFIG (unchanged from v1) ====== */
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxhossWyP6ufb_sG1JpsRax5oZgDwfDVowSkn5pVw-nALCn6r19Hrwg2j82CZCQW4Ei/exec";
 const FORM_KEY   = "ForeverEver-2026";   // must match FORM_KEY in Code.gs
-const FORM_VERSION = "v2 one-photo + sign · Admin Fee 12% · Terms 2026-11-25";
+const FORM_VERSION = "v2 one-photo + sign · Admin Fee 22% · Terms 2026-11-25";
 const OCR_LIB = "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js";
 /* ======================================== */
 
@@ -504,7 +504,7 @@ function renderConsent(){
   const min = m ? `the <b>${fmtMoney(m)} table minimum</b>` : 'the <b>table minimum</b>';
   const dep = d ? ` (less my ${fmtMoney(d)} deposit)` : '';
   $('consent').innerHTML =
-    `By signing, I authorize Forever Ever to charge ${card} for ${min}${dep}, charged in full at seating — any unused portion is non-refundable — plus all purchases on my check, sales tax, and a <span class="fee">12% Admin Fee</span>. <u>The Admin Fee is not a gratuity and is not distributed to service staff.</u> Gratuity is at my discretion. I agree to the full terms below and to sign electronically.`;
+    `By signing, I authorize Forever Ever to charge ${card} for ${min}${dep}, charged in full at seating — any unused portion is non-refundable — plus all purchases on my check, sales tax, and a <span class="fee">22% Admin Fee</span>. <u>The Admin Fee is not a gratuity and is not distributed to service staff.</u> Gratuity is at my discretion. I agree to the full terms below and to sign electronically.`;
   $('sigName').textContent = f.guestName ? f.guestName : 'Cardholder signature';
 }
 
